@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Central | NFC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Football Central</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#teams">NFC Teams</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#scores">Recent Scores</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Your Home for NFC Football</h2>
+        <p>Keep up with NFC teams, upcoming games, and recent scores all in one place.</p>
+        <a class="button" href="#teams">Explore Teams</a>
+        <a class="button" href="#scores">View Scores</a>
+    </section>
+
+    <main>
+        <section id="teams">
+            <h2>NFC Teams</h2>
+            <p>Search for your favorite NFC team.</p>
+
+            <input type="text" id="teamSearch" placeholder="Search teams...">
+
+            <div id="teamList" class="team-grid"></div>
+        </section>
+
+        <section id="schedule">
+            <h2>Upcoming Games</h2>
+            <div class="game-card">
+                <p><strong>December 6</strong></p>
+                <p>Lions at Falcons</p>
+                <p>Packers at Saints</p>
+                <p>49ers at Giants</p>
+                <p>Eagles at Cardinals</p>
+                <p>Panthers at Vikings</p>
+            </div>
+
+            <div class="game-card">
+                <p><strong>December 7</strong></p>
+                <p>Cowboys at Seahawks</p>
+                <p>Check official schedules for updates.</p>
+            </div>
+        </section>
+
+        <section id="scores">
+            <h2>Recent Scores</h2>
+
+            <div class="score-grid">
+                <div class="score-card">
+                    <h3>November 26</h3>
+                    <p>Bears 39 - 35 Lions</p>
+                    <p>Eagles 39 - 38 Cowboys</p>
+                    <p>Rams 26 - 13 Packers</p>
+                </div>
+
+                <div class="score-card">
+                    <h3>November 29</h3>
+                    <p>Giants 34 - 30 Colts</p>
+                    <p>Vikings 28 - 14 Falcons</p>
+                    <p>Commanders 27 - 17 Cardinals</p>
+                    <p>49ers 20 - 17 Seahawks</p>
+                </div>
+
+                <div class="score-card">
+                    <h3>November 30</h3>
+                    <p>Panthers 38 - 20 Buccaneers</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Football Central | Your Home for NFC Football</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
