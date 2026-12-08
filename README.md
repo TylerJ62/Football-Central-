@@ -30,7 +30,7 @@ Football Central is a website focused on the NFC in the NFL. It gives football f
 4. View upcoming games and recent scores.
 
 ## Live Website
-[Insert your GitHub Pages website link here]
+https://tylerj62.github.io/Football-Central-/
 
 ## Creator
 Created by Tyler Johnson 
